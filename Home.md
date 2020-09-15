@@ -10,15 +10,11 @@
 
 ## 全体の流れ
 
-IFTTTのアカウント登録
-↓
-アプレットの作成
-↓
-IFTTTの設定This(コレが起きたら)
-↓
-IFTTTの設定That(アレをする)
-↓
-Android用デモアプリ(link_demo_app)の設定
+1.  IFTTTのアカウント登録
+2.  アプレットの作成
+3.  IFTTTの設定This(コレが起きたら)
+4.  IFTTTの設定That(アレをする)
+5.  Android用デモアプリ(link_demo_app)の設定
 
 ## IFTTT連携設定例
 
